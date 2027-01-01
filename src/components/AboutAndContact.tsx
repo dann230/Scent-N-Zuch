@@ -23,7 +23,7 @@ export function AboutAndContact() {
             >
               <div className="relative w-full max-w-[400px] overflow-hidden rounded-2xl border border-[#e7dcc6] bg-[#faf3eb] p-6 shadow-[0_24px_60px_-30px_rgba(143,107,32,0.35)]">
                 <img
-                  src="/assets/aistudio/image_b5155024.png"
+                  src="assets/aistudio/image_b5155024.png"
                   alt="Scent N Zuch official logo emblem"
                   className="aspect-square w-full object-contain"
                 />
