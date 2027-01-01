@@ -1,0 +1,6 @@
+{
+  "name": "Scent N Zuch",
+  "description": "Authentic luxury designer and niche perfumes curated for confidence, style, and lasting impressions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
